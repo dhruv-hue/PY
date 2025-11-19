@@ -4,10 +4,12 @@ class Addition:
         self.t2 = t2
 
     def __add__(self, a1):
-        t1 = self.t1 + a1.t1
-        t2 = self.t2 + a1.t2
-        temp = Addition(t1, t2)
+        c1 = self.t1 + self.t2
+        c2 = a1.t1 + a1.t2
+
+        temp = Addition(c1,c2)
         return temp
+        # return Addition(self.t1+a1.t1)
 
     def display(self):
         print(f"The addition of two numbers is ({self.t1}, {self.t2})")
